@@ -1,0 +1,42 @@
+{
+  "name": "askpull-mcp",
+  "version": "0.1.0",
+  "description": "Local MCP server for AskPull: ask Doubao, DeepSeek, Yuanbao, ChatGPT, Gemini and other AI platforms and get their answers, sources and citations",
+  "mcpName": "app.askpull/mcp",
+  "type": "module",
+  "bin": {
+    "askpull-mcp": "bin.js"
+  },
+  "files": [
+    "bin.js",
+    "bridge.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "doubao",
+    "deepseek",
+    "chatgpt",
+    "ai-visibility",
+    "geo",
+    "citations",
+    "brand-monitoring"
+  ],
+  "homepage": "https://askpull.app/en/mcp",
+  "license": "MIT",
+  "author": "AskPull <support@askpull.app>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/askpull/askpull-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/askpull/askpull-mcp/issues"
+  }
+}

@@ -69,6 +69,12 @@ AskPull 的本地 MCP 服务。Claude Desktop、Cherry Studio、Cursor 等用命
 
 付费工具必须带价格上限才能运行，报价免费，采集失败、拒答和没有回答都不收费。更多说明见[中文文档](https://askpull.app/docs/mcp)。
 
+## On Glama
+
+[![askpull-mcp on Glama](https://glama.ai/mcp/servers/askpull/askpull-mcp/badges/score.svg)](https://glama.ai/mcp/servers/askpull/askpull-mcp)
+
+The [Glama listing](https://glama.ai/mcp/servers/askpull/askpull-mcp) shows this server's settings, source and quality score.
+
 ## Links
 
 - [Documentation](https://askpull.app/en/docs/mcp)

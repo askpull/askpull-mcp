@@ -72,6 +72,8 @@ AskPull 的本地 MCP 服务。Claude Desktop、Cherry Studio、Cursor 等用命
 ## On Glama
 
 [![askpull-mcp on Glama](https://glama.ai/mcp/servers/askpull/askpull-mcp/badges/score.svg)](https://glama.ai/mcp/servers/askpull/askpull-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-askpull-askpull-mcp-db442925/badge.svg)](https://www.tensorblock.co/mcp/servers/github-askpull-askpull-mcp-db442925)
+
 
 The [Glama listing](https://glama.ai/mcp/servers/askpull/askpull-mcp) shows this server's settings, source and quality score.
 
